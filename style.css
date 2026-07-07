@@ -1,0 +1,118 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box; 
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+}
+
+body {
+    display: grid;
+    grid-template-columns: 1fr 1fr 200px;
+    grid-template-rows: 100px 1fr 100px;
+    grid-template-areas: 
+        "header header header"
+        "main main aside"
+        "footer footer footer"
+    ;
+    gap: 12px; 
+    height: 100vh;
+    background-color: #f4f6f9; 
+    padding: 12px; 
+}
+
+
+
+.header {
+    grid-area: header;
+    background-color: #1e1e24; 
+    border-radius: 8px;
+    display: flex;
+    justify-content: left;
+    align-items: center;
+}
+
+.header p{
+    padding: 70px;
+    color: rgb(221, 221, 221);
+    font-weight: bold;
+
+}
+
+.aside {
+    grid-area: aside;
+    background-color: #1e1e24; 
+    border-radius: 8px;
+}
+
+.main {
+    grid-area: main;
+    background-color: #ffffff; 
+    border: 1px solid #e0e0e0; 
+    border-radius: 8px;
+}
+
+.footer {
+    grid-area: footer;
+    background-color: #1e1e24;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: rgb(221, 221, 221);
+    font-weight: bold;
+}
+
+
+.aside nav {
+    display: flex;
+    flex-direction: column; 
+    gap: 8px;             
+    padding: 15px;         
+}
+
+.aside nav .item {
+    width: 100%;           
+    padding: 12px 16px;          
+    text-align: left;      
+    background-color: #2a2a35; 
+    color: #ffffff;            
+    border: none;              
+    border-radius: 6px;        
+    font-size: 14px;
+    transition: 0.5s;
+}
+
+.aside nav .item:hover {
+    background-color: #00bcd4; 
+    color: #1e1e24;            
+}
+
+
+section {
+    display: none;
+}
+
+section.active { 
+    display: block;
+    height: 100%;
+    display: flex;
+    align-items: center;     
+    justify-content: center;   
+    height: 100%;
+    padding: 20px;              
+    text-align: center; 
+    flex-direction: column;
+    gap: 20px;
+}
+
+
+.header p {
+    padding: 0 20px; 
+    color: rgb(221, 221, 221);
+    font-weight: bold;
+}
+
+h1{
+    border-bottom: #1e1e24 solid 2px;
+    padding: 0 50px 10px 50px;
+}
